@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-29T18:31:57 EET" name="Default suite" finished-at="2025-12-29T18:32:58 EET" duration-ms="61622">
+    <groups>
+    </groups>
+    <test started-at="2025-12-29T18:31:57 EET" name="Default test" finished-at="2025-12-29T18:32:58 EET" duration-ms="61622">
+      <class name="MobileAutomation.MyTestCases">
+        <test-method is-config="true" signature="mySetUp()[pri:0, instance:MobileAutomation.MyTestCases@4c402120]" started-at="2025-12-29T18:31:57 EET" name="mySetUp" finished-at="2025-12-29T18:31:57 EET" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- mySetUp -->
+        <test-method is-config="true" signature="myBeforeEachTest()[pri:0, instance:MobileAutomation.MyTestCases@4c402120]" started-at="2025-12-29T18:31:57 EET" name="myBeforeEachTest" finished-at="2025-12-29T18:32:04 EET" duration-ms="7418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeEachTest -->
+        <test-method signature="MyTest()[pri:1, instance:MobileAutomation.MyTestCases@4c402120]" started-at="2025-12-29T18:32:04 EET" name="MyTest" finished-at="2025-12-29T18:32:07 EET" duration-ms="3089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- MyTest -->
+        <test-method is-config="true" signature="myBeforeEachTest()[pri:0, instance:MobileAutomation.MyTestCases@4c402120]" started-at="2025-12-29T18:32:07 EET" name="myBeforeEachTest" finished-at="2025-12-29T18:32:16 EET" duration-ms="8524" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeEachTest -->
+        <test-method signature="clickonNumbersOnly()[pri:2, instance:MobileAutomation.MyTestCases@4c402120]" started-at="2025-12-29T18:32:16 EET" name="clickonNumbersOnly" finished-at="2025-12-29T18:32:24 EET" duration-ms="8391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonNumbersOnly -->
+        <test-method is-config="true" signature="myBeforeEachTest()[pri:0, instance:MobileAutomation.MyTestCases@4c402120]" started-at="2025-12-29T18:32:24 EET" name="myBeforeEachTest" finished-at="2025-12-29T18:32:33 EET" duration-ms="8511" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeEachTest -->
+        <test-method signature="clickonNumbersOnly()[pri:2, instance:MobileAutomation.MyTestCases@4c402120]" started-at="2025-12-29T18:32:33 EET" name="clickonNumbersOnly" finished-at="2025-12-29T18:32:41 EET" duration-ms="8436" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonNumbersOnly -->
+        <test-method is-config="true" signature="myBeforeEachTest()[pri:0, instance:MobileAutomation.MyTestCases@4c402120]" started-at="2025-12-29T18:32:41 EET" name="myBeforeEachTest" finished-at="2025-12-29T18:32:50 EET" duration-ms="8725" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- myBeforeEachTest -->
+        <test-method signature="clickonNumbersOnly()[pri:2, instance:MobileAutomation.MyTestCases@4c402120]" started-at="2025-12-29T18:32:50 EET" name="clickonNumbersOnly" finished-at="2025-12-29T18:32:58 EET" duration-ms="8477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickonNumbersOnly -->
+      </class> <!-- MobileAutomation.MyTestCases -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
